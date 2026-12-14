@@ -1,0 +1,19 @@
+ITS Parte Servicio - PWA instalable
+
+CONTENIDO
+- index.html: aplicación.
+- manifest.webmanifest: configuración instalable.
+- sw.js: Service Worker.
+- icons/: iconos 192 y 512.
+- Codigo.gs: backend actual de Apps Script.
+
+CÓMO INSTALAR
+1. Subir toda esta carpeta a un hosting HTTPS.
+2. Abrir la URL desde Chrome en Android.
+3. Menú de Chrome > "Instalar aplicación" o "Agregar a pantalla principal".
+4. La app quedará con ícono propio y abrirá en modo standalone.
+
+IMPORTANTE
+- Para que una PWA sea instalable correctamente, debe servirse por HTTPS (o localhost durante pruebas).
+- La interfaz puede abrirse desde caché, pero funciones como Google Sheets, Drive, historial, seguimiento automático y correo requieren conexión a Internet.
+- Si actualizás index.html en el hosting, cambiá CACHE_NAME en sw.js (por ejemplo v2, v3...) para forzar actualización de caché.
